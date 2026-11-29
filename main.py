@@ -6,4 +6,5 @@ if y != 0:
 else:
     result = "Ошибка: деление на ноль"
 
-print(result)
+product = x * y
+print(product)
